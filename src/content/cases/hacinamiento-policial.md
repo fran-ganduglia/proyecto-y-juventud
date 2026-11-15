@@ -1,5 +1,5 @@
 ---
-title: "hacinamiento policial "
+title: "HACINAMIENTO POLICIAL "
 summary: |-
   Investigación sobre la asignación de viáticos y recursos del Ministerio de
   Seguridad para la visita papal. Las pruebas de testimonios y gráfica que
