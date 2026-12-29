@@ -22,6 +22,11 @@ pressLinks:
     title: Cual es el calendario electoral de la Provincia de Bs. As, para las
       elecciones 2027.
     outlet: Lanus Sala de Prensa
+  - kind: Instagram
+    url: https://www.instagram.com/p/Dhi807Fw1u8/
+    title: "ELECCIONES 2027: ¿CÓMO Y CUÁNDO SE VOTARÁ EN LA PROVINCIA DE BUENOS
+      AIRES?"
+    outlet: sala_de_prensa_ok
 ---
 
 Esta investigación nace bajo el contexto de confusión que existe en la sociedad,
