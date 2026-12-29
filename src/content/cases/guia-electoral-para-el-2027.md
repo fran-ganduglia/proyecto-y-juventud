@@ -27,6 +27,11 @@ pressLinks:
     title: "ELECCIONES 2027: ¿CÓMO Y CUÁNDO SE VOTARÁ EN LA PROVINCIA DE BUENOS
       AIRES?"
     outlet: sala_de_prensa_ok
+  - outlet: sala de prensa
+    url: https://www.facebook.com/share/v/1APcW6JtB8/
+    kind: Facebook
+    title: "ELECCIONES 2027: ¿CÓMO Y CUÁNDO SE VOTARÁ EN LA PROVINCIA DE BUENOS
+      AIRES?"
 ---
 
 Esta investigación nace bajo el contexto de confusión que existe en la sociedad,
